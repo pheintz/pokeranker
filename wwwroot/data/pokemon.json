@@ -12091,6 +12091,9 @@
       "SCALD",
       "DRAIN_PUNCH"
     ],
+    "extraChargedMoves": [
+      "CHILLING_WATER_PLUS"
+    ],
     "eliteMoves": [
       "SURF"
     ],
@@ -12116,7 +12119,8 @@
     },
     "tags": [
       "mega",
-      "shadoweligible"
+      "shadoweligible",
+      "supermega"
     ],
     "buddyDistance": 3,
     "thirdMoveCost": 50000,
