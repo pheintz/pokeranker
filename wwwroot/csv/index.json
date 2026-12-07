@@ -40,6 +40,10 @@
     "label": "Mega"
   },
   {
+    "file": "cp1500_mountain_overall_rankings.csv",
+    "label": "Mountain"
+  },
+  {
     "file": "cp1500_spectral_overall_rankings.csv",
     "label": "Spectral"
   },
