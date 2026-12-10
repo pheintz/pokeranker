@@ -16,6 +16,10 @@
     "label": "Copadiluvio"
   },
   {
+    "file": "cp1500_euic2027_overall_rankings.csv",
+    "label": "Euic2027"
+  },
+  {
     "file": "cp1500_fable_overall_rankings.csv",
     "label": "Fable"
   },
@@ -42,6 +46,10 @@
   {
     "file": "cp1500_mountain_overall_rankings.csv",
     "label": "Mountain"
+  },
+  {
+    "file": "cp1500_paw_overall_rankings.csv",
+    "label": "Paw"
   },
   {
     "file": "cp1500_spectral_overall_rankings.csv",
