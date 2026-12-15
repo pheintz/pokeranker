@@ -32,6 +32,10 @@
     "label": "Halloweenmega"
   },
   {
+    "file": "cp1500_holiday_overall_rankings.csv",
+    "label": "Holiday"
+  },
+  {
     "file": "cp1500_laic2027_overall_rankings.csv",
     "label": "Laic2027"
   },
